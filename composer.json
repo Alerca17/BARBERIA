@@ -1,0 +1,23 @@
+{
+    "name": "alejo/app",
+    "description": "Proyecto para la gestion de citas en un salon de belleza, hecho con php, mvc",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "MVC\\": "./",
+            "Controllers\\": "./controllers",
+            "Model\\": "./models",
+            "Classes\\": "./classes"
+        }
+    },
+    "authors": [
+        {
+            "name": "Alejandro Correa Arias",
+            "email": "alejoariascorrea@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^7.0",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}

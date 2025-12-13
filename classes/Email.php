@@ -30,7 +30,7 @@ class Email
         $mail->Username = $_ENV['MAIL_USERNAME'];
         $mail->Password = $_ENV['MAIL_PASSWORD'];
 
-        $mail->setFrom($_ENV['MAIL_FROM'], $_ENV['MAIL_FROM_NAME']);
+        $mail->setFrom('cuenta@appsalon.com', 'AppSalon.com');
         $mail->addAddress($this->email, $this->nombre);
         $mail->Subject = 'Confirma tu cuenta';
 
@@ -62,7 +62,7 @@ class Email
         $mail->Username = $_ENV['MAIL_USERNAME'];
         $mail->Password = $_ENV['MAIL_PASSWORD'];
 
-        $mail->setFrom($_ENV['MAIL_FROM'], $_ENV['MAIL_FROM_NAME']);
+        $mail->setFrom('cuenta@appsalon.com', 'AppSalon.com');
         $mail->addAddress($this->email, $this->nombre);
         $mail->Subject = 'Restablece tu password';
 
